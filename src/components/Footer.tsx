@@ -16,7 +16,7 @@ export const Footer: React.FC = () => {
 
   <div className="flex items-center gap-4">
   <a
-  href="https://github.com/sh4d3x"
+  href="https://github.com/sh4d3xv"
   target="_blank"
   rel="noopener noreferrer"
   className="inline-flex items-center gap-2 text-sm text-zinc-500 hover:text-zinc-200 transition-colors"

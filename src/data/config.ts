@@ -10,6 +10,6 @@ export const siteConfig: SiteConfig = {
   projects: projectsData,
   skills: skillsData,
   github: {
-    username: "sh4d3x"
+    username: "sh4d3xv"
   }
 };

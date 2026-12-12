@@ -62,7 +62,7 @@ export const Navbar: React.FC = () => {
   </a>
   ))}
   <a
-  href="https://github.com/sh4d3x"
+  href="https://github.com/sh4d3xv"
   target="_blank"
   rel="noopener noreferrer"
   className="p-2 rounded-lg glass-panel text-zinc-400 hover:text-zinc-100 transition-colors"

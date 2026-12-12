@@ -3,8 +3,8 @@ import { SocialLink } from '../types';
 export const socialsData: SocialLink[] = [
   {
     platform: "GitHub",
-    url: "https://github.com/sh4d3x",
-    username: "sh4d3x",
+    url: "https://github.com/sh4d3xv",
+    username: "sh4d3xv",
     icon: "Github"
   },
   {
