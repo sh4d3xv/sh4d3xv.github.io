@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+ZENORA-REMOTE/
+zenora/
+zenora12/
+zenora121/
+portfolio/
+sh4d3x-command-center/
+tess.html
