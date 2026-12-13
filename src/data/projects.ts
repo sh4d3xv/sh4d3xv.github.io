@@ -34,6 +34,22 @@ export const projectsData: Project[] = [
     githubUrl: "https://github.com/sh4d3x"
   },
   {
+    id: "sh4d3x-portfolio-builder",
+    title: "SH4D3X Portfolio Builder",
+    category: "web",
+    featured: true,
+    status: "active",
+    description: "A web-based portfolio builder for creating and customizing personal portfolio websites.",
+    longDescription: "SH4D3X Portfolio Builder provides customizable templates and tools to build a personal portfolio website without starting from scratch.",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Supabase"],
+    highlights: [
+      "Multiple portfolio templates",
+      "Customizable portfolio content",
+      "Responsive portfolio websites"
+    ],
+    liveUrl: "https://builder.sh4d3x.my.id"
+  },
+  {
     id: "sh4d3x-web",
     title: "sh4d3x Modern Web Showcase",
     category: "web",
