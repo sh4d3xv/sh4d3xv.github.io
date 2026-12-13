@@ -9,8 +9,8 @@ export const socialsData: SocialLink[] = [
   },
   {
     platform: "Telegram",
-    url: "https://t.me/sh4d3x",
-    username: "@sh4d3x",
+    url: "https://t.me/sjWw1",
+    username: "@sjWw1",
     icon: "Send"
   },
   {
