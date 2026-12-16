@@ -1,0 +1,17 @@
+{
+  "name": "SH4D3X — Personal Developer Portfolio",
+  "short_name": "SH4D3X",
+  "description": "Independent developer building web interfaces, Android tools, and small systems. Selected work and experiments by SH4D3X.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f1e6",
+  "theme_color": "#f5f1e6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

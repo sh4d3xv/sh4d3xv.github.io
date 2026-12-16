@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f1e6" />
+  <circle cx="1040" cy="120" r="240" fill="#ece5d6" />
+  <circle cx="1040" cy="120" r="150" fill="none" stroke="#c74439" stroke-opacity="0.46" stroke-width="2" />
+  <circle cx="1040" cy="120" r="86" fill="none" stroke="#202623" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="5 7" />
+  <rect x="80" y="72" width="10" height="10" rx="3" fill="#d6f04d" />
+  <text x="104" y="83" fill="#202623" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4">SH4D3X<tspan fill="#c74439">.</tspan></text>
+  <text x="72" y="382" fill="#202623" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="230" font-weight="800" letter-spacing="-10">SH<tspan fill="#c74439">4</tspan>D<tspan fill="#c74439">3</tspan>X</text>
+  <line x1="80" y1="458" x2="1120" y2="458" stroke="#a9a28f" stroke-width="2" />
+  <text x="80" y="512" fill="#555d57" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0.4">Independent developer / Web, software, AI</text>
+  <text x="1120" y="512" fill="#737b74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2.4" text-anchor="end">PORTFOLIO / 2026</text>
+</svg>
